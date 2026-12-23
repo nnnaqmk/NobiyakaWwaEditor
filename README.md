@@ -12,4 +12,4 @@
 - このソフトウェアを使用したことによりいかなるトラブルや損害が発生した場合も、製作者は責任を負いません。
 
 ## ダウンロード
-[最新版をダウンロード](https://github.com/NobiyakaWwaEditor/MySoftware/releases/latest)
+[最新版をダウンロード](https://github.com/nnnaqmk/NobiyakaWwaEditor/releases/latest)
